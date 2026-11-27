@@ -90,6 +90,7 @@ fi
 GRUB_CMDLINE_LINUX="${GRUB_CMDLINE_LINUX} nohibernate "
 
 ## LIVE Mode | USER Session (non-advanced)
+boot_mode_id='live'
 if test -x /etc/grub.d/10_00_linux_dist ; then
    /etc/grub.d/10_00_linux_dist
 elif test -x /etc/grub.d/10_linux ; then
