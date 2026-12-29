@@ -20,7 +20,7 @@ output() {
 }
 
 ## Do this only in chroot (during the build process).
-if ! ischroot --default-false >/dev/null 2>&1 ; then
+if ! systemd-detect-virt --chroot --quiet >/dev/null 2>&1 ; then
    exit 0
 fi
 

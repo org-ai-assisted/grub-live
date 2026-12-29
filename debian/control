@@ -14,7 +14,7 @@ Rules-Requires-Root: no
 
 Package: grub-live
 Architecture: all
-Depends: ${misc:Depends}
+Depends: systemd, ${misc:Depends}
 Description: grub live boot menu entry
  Base grub-live package. You probably do not want to install this directly,
  install grub-live-dracut instead.
